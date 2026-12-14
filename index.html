@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>  MIta Glow & Shine Beauty Parlour - Online Booking</title>
+  <!-- External CSS file ko HTML se jodna -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header>
+    <h1> Mita Glow & Shine Beauty Parlour</h1>
+    <p>ଆପଣଙ୍କ ସୌନ୍ଦର୍ଯ୍ୟ, ଆମର ପରିଚୟ</p>
+  </header>
+
+  <!-- 2. NAVIGATION MENU -->
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#booking">Online Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+<!-- 3. SERVICES SECTION -->
+<div class="container" id="services">
+  <h2 class="section-title">ଆମର ସ୍ୱତନ୍ତ୍ର ସେବା ସମୂହ</h2>
+  <div class="services-box">
+    
+    <div class="card">
+      <img src="facial.jpeg" alt="Gold & Herbal Facial" class="service-img">
+      <h3>ଗୋଲ୍ଡ ଏବଂ ହର୍ବାଲ୍ ଫେସିଆଲ୍</h3>
+      <p>ମୁହଁର ଚମକ ଏବଂ ପ୍ରାକୃତିକ ଗ୍ଲୋ ପାଇଁ ସର୍ବୋତ୍ତମ ଫେସିଆଲ୍ ଟ୍ରିଟମେଣ୍ଟ।</p>
+      <span class="price">₹ 799</span>
+    </div>
+
+    <div class="card">
+      <img src="hair.jpeg" alt="Hair Cut & Spa" class="service-img">
+      <h3>ହେୟାର କଟ୍ ଏବଂ ସ୍ପା</h3>
+      <p>ଆଧୁନିକ ହେୟାର ଷ୍ଟାଇଲିଂ ଏବଂ କେଶର ମଜବୁତି ପାଇଁ ଡିପ୍ ହେୟାର ସ୍ପା।</p>
+      <span class="price">₹ 599</span>
+    </div>
+
+    <div class="card">
+      <img src="bridal.jpeg" alt="Bridal Makeup" class="service-img">
+      <h3>ବ୍ରାଇଡାଲ୍ ମେକଅପ୍</h3>
+      <p>ବିବାହ ଏବଂ ପାର୍ଟି ପାଇଁ HD ଏବଂ ୱାଟରପ୍ରୁଫ୍ ବ୍ରାଇଡାଲ୍ ମେକଅପ୍ ପ୍ୟାକେଜ୍।</p>
+      <span class="price">₹ 4,999</span>
+    </div>
+
+  </div>
+</div>
+  
+
+  <!-- 4. ONLINE BOOKING SECTION -->
+  <div class="container" id="booking">
+    <div class="booking-section">
+      <h2 class="section-title">Online Appointment Book Karein</h2>
+      
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="custName">Name:</label>
+          <input type="text" id="custName" placeholder="Apna poora naam likhein" required>
+        </div>
+
+        <div class="form-group">
+          <label for="custPhone">Mobile Number:</label>
+          <input type="tel" id="custPhone" placeholder="10 digit mobile number" pattern="[0-9]{10}" required>
+        </div>
+
+        <div class="form-group">
+          <label for="serviceSelect">Service:</label>
+          <select id="serviceSelect" required>
+            <option value="Gold & Herbal Facial (₹799)">ଗୋଲ୍ଡ ଏବଂ ହର୍ବାଲ୍ ଫେସିଆଲ୍ - ₹799</option>
+            <option value="Hair Cut & Spa (₹599)">ହେୟାର କଟ୍ ଏବଂ ସ୍ପା- ₹599</option>
+            <option value="Bridal Makeup (₹4,999)">ବ୍ରାଇଡାଲ୍ ମେକଅପ୍ - ₹4,999</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookDate">Date :</label>
+            <input type="date" id="bookDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="bookTime">Time :</label>
+            <input type="time" id="bookTime" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">submit</button>
+      </form>
+
+      <!-- Booking ke baad yahan receipt/confirmation dikhega -->
+      <div id="confirmationBox" class="confirmation-box hidden">
+        <h3>Booking Successful!</h3>
+        <p id="confirmDetails"></p>
+        <a id="whatsappBtn" href="#" target="_blank" class="btn-whatsapp">WhatsApp Par Slip Bhejein</a>
+      </div>
+    </div>
+
+    <!-- Saved Bookings List (ଆପଣ ବୁକ୍ କରିଥିବା ତାଲିକା) -->
+<div class="saved-bookings">
+  <h3>ଆପଣଙ୍କର ସେଭ୍ ହୋଇଥିବା ବୁକିଂ</h3>
+  <ul id="bookingList">
+    <li class="empty-msg">ବର୍ତ୍ତମାନ ସୁଦ୍ଧା କୌଣସି ବୁକିଂ ହୋଇନାହିଁ।</li>
+  </ul>
+</div>
+</div>
+
+<!-- 5. FOOTER -->
+<footer id="contact">
+  <p><strong>ଗ୍ଲୋ ଏବଂ ସାଇନ୍ ବ୍ୟୁଟି ପାର୍ଲର (Glow & Shine Beauty Parlour)</strong></p>
+  <p>ଠିକଣା: ମେନ୍ ମାର୍କେଟ୍ ରୋଡ୍ | ସମୟ: ସକାଳ ୧୦ ଟାରୁ ରାତି ୮ ଟା ପର୍ଯ୍ୟନ୍ତ</p>
+  <p>କଲ୍ / ହ୍ୱାଟ୍ସଆପ୍: +91 98765-43210</p>
+</footer>
+  <!-- External JavaScript file ko HTML se jodna -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+/* =========================================
+   1. BASIC RESET & BODY
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff1f2;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =========================================
+   2. HEADER & NAVIGATION
+   ========================================= */
+header {
+  background-color: #be185d;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+nav {
+  background-color: #9d174d;
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   3. SERVICES CARDS (DESKTOP & MOBILE FLEX)
+   ========================================= */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.section-title {
+  text-align: center;
+  color: #be185d;
+  margin-bottom: 20px;
+  font-size: 25px;
+}
+
+.services-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  width: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #be185d;
+  margin-bottom: 10px;
+}
+
+.price {
+  display: inline-block;
+  background-color: #fce7f3;
+  color: #be185d;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+/* =========================================
+   4. ONLINE BOOKING FORM
+   ========================================= */
+.booking-section, .saved-bookings {
+  background-color: white;
+  max-width: 480px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  margin-bottom: 15px;
+  flex: 1;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #be185d;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #831843;
+}
+
+/* =========================================
+   5. CONFIRMATION BOX & SAVED LIST
+   ========================================= */
+.hidden {
+  display: none;
+}
+
+.confirmation-box {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #dcfce7;
+  border: 1px solid #16a34a;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.confirmation-box h3 {
+  color: #15803d;
+  margin-bottom: 8px;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  margin-top: 12px;
+  background-color: #16a34a;
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.saved-bookings h3 {
+  color: #be185d;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+#bookingList {
+  list-style: none;
+}
+
+#bookingList li {
+  background-color: #fce7f3;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+#bookingList li.empty-msg {
+  background-color: #f8fafc;
+  color: #64748b;
+  text-align: center;
+}
+
+/* =========================================
+   6. FOOTER & MOBILE RESPONSIVE
+   ========================================= */
+footer {
+  background-color: #831843;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 4px 10px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+/* =========================================
+   7. Image Gouup
+   ========================================= */
+
+.service-img {
+  width: 100%;        /* कार्ड की पूरी चौड़ाई लेगा */
+  height: 180px;      /* फ़ोटो की ऊंचाई फिक्स करेगा ताकि बहुत बड़ी न दिखे */
+  object-fit: cover;  /* फ़ोटो को बिना खींचे या खराब किए बॉक्स में फिट करेगा */
+  border-radius: 8px; /* कोनों को हल्का गोल करेगा */
+  margin-bottom: 12px;
+}
