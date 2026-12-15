@@ -32,8 +32,8 @@ bookingForm.addEventListener('submit', function(event) {
     confirmationBox.classList.remove('hidden');
 
     const waBase = "https://" + "wa.me/" + "916359033426?text=";
-    const msg = Namaste Glow & Shine Parlour! Mujhe appointment book karna hai:%0A*Naam:* ${name}%0A*Mobile:* ${phone}%0A*Service:* ${service}%0A*Date:* ${date}%0A*Time:* ${time};
-    const fullWaUrl = waBase + msg;
+    const rawMsg = Namaste Glow & Shine Parlour! Mujhe appointment book karna hai:\n*Naam:* ${name}\n*Mobile:* ${phone}\n*Service:* ${service}\n*Date:* ${date}\n*Time:* ${time};
+    const fullWaUrl = waBase + encodeURIComponent(rawMsg);
 
     whatsappBtn.href = fullWaUrl;
 
